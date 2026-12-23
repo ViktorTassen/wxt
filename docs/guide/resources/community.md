@@ -18,4 +18,5 @@ This page is dedicated to all the awesome people how have made something for WXT
 
 ## Starter Templates
 
+- [ExtensionStart](https://github.com/extensionstart/starter): WXT + React starter for paid extensions, with Google and email sign-in, Stripe checkout, a server-checked paywall and a Firebase or Supabase backend. MIT.
 - [Keyturn Kit](https://github.com/keyturnkit/keyturn-kit): WXT + React starter for paid extensions, with Lemon Squeezy license keys checked from the extension, offline grace and tests. MIT.
